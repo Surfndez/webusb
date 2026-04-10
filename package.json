@@ -36,8 +36,8 @@
     "@yowasp/yosys": "release",
     "esbuild": "^0.25.8",
     "eslint": "^9.31.0",
-    "lodash": "^4.17.21",
-    "solid-js": "^1.9.10",
+    "lodash": "^4.18.1",
+    "solid-js": "^1.9.12",
     "typescript-eslint": "^8.37.0",
     "xterm-pty": "^0.11.1"
   },
